@@ -2,6 +2,9 @@
 
 *A professional book on rebuilding, restoring, redesigning, and exporting any image-based document — written from a real, completed 8K reconstruction.*
 
+> **Support this work** — the book stays free. Small contributions fund the next
+> edition and deeper field tests. **MTN Uganda MoMo:** `256780344722` · [Full guide](SUPPORT.md)
+
 ## What this book is
 
 This is a working manual. It teaches you a complete pipeline for taking a document that exists only as a flat image — an image-only PDF, a scan, a poster, a page of a book — and turning it into a structured, typed, editable project that can be exported at any size, including 8K.
