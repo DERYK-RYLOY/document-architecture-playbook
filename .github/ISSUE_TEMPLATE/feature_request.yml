@@ -1,0 +1,17 @@
+name: New chapter or pattern
+description: Suggest a new document pattern or expanded explanation.
+title: "[Add]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs in the playbook
+    validations:
+      required: true

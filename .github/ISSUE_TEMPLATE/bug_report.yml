@@ -1,0 +1,27 @@
+name: Code or instruction correction
+description: Report a broken code snippet or a step that does not work.
+title: "[Fix]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: chapter
+    attributes:
+      label: Chapter and section
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: Exact error or symptom
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: OS, Node version, package versions
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Fix you found, if any

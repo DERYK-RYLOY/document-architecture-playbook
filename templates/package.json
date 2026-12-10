@@ -1,0 +1,32 @@
+{
+  "name": "world-hierarchy-pyramid",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "assets": "tsx src/tools/extract-assets.ts",
+    "export": "tsx src/index.ts export",
+    "check": "tsc --noEmit",
+    "build": "npm run assets && npm run export -- --width 7680 --format pdf --mode fidelity"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "pdf-lib": "^1.17.1",
+    "pdf-to-img": "^7.0.2",
+    "pdfjs-dist": "^6.5.438",
+    "potrace": "^2.1.8",
+    "sharp": "^0.35.6",
+    "svgo": "^4.1.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vtracer": "^1.0.8"
+  },
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^26.6.11"
+  }
+}
