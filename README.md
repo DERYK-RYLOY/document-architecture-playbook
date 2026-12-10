@@ -2,8 +2,12 @@
 
 *A professional book on rebuilding, restoring, redesigning, and exporting any image-based document — written from a real, completed 8K reconstruction.*
 
-> **Support this work** — the book stays free. Small contributions fund the next
-> edition and deeper field tests. **MTN Uganda MoMo:** `256780344722` · [Full guide](SUPPORT.md)
+<div align="center">
+
+[![Support this work — MTN MoMo 256780344722](https://img.shields.io/badge/%F0%9F%92%9B_Support_this_work-MTN_MoMo_256780344722-FFCC00?style=for-the-badge&labelColor=1a1a1a)](SUPPORT.md)
+[![Star this repository](https://img.shields.io/badge/%E2%AD%90_Star-this_repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DERYK-RYLOY/document-architecture-playbook/stargazers)
+
+</div>
 
 ## What this book is
 
