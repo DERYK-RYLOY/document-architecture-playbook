@@ -5,8 +5,8 @@
 **Every repository here is free â€” forever.**
 Donations pay for the hours behind the next build.
 
-[![MTN MoMo](https://img.shields.io/badge/%F0%9F%92%9B_MTN_MoMo-256780344722-FFCC00?style=for-the-badge)](SUPPORT.md#mtn-uganda-mobile-money)
-[![Crypto](https://img.shields.io/badge/%E2%9B%93_Crypto-wallets_below-627EEA?style=for-the-badge)](SUPPORT.md#crypto-direct-transfer)
+[![MTN MoMo](https://img.shields.io/badge/%F0%9F%92%9B_MTN_MoMo-256780344722-FFCC00?style=for-the-badge)](SUPPORT.md)
+[![Crypto](https://img.shields.io/badge/%E2%9B%93_Crypto-wallets_below-627EEA?style=for-the-badge)](SUPPORT.md)
 [![MIT](https://img.shields.io/badge/License-MIT-3DA639?style=for-the-badge)](LICENSE)
 
 </div>
